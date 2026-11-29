@@ -7,7 +7,6 @@ struct Node {
     int value;
     Node *next;
     Node *prev;
-
     Node(int k, int v) {
         key = k;
         value = v;
@@ -32,7 +31,6 @@ public:
         head->next = tail;
         tail->prev = head;
     }
-
     int get(int key) {
         if (mpp.find(key) == mpp.end())
             return -1;
@@ -44,7 +42,6 @@ public:
 
         return node->value;
     }
-
     void put(int key, int value) {
 
         if (mpp.find(key) != mpp.end()) {
