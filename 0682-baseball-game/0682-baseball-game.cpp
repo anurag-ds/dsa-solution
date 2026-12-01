@@ -15,27 +15,21 @@ public:
                 st.push(a);
                 st.push(a + b);
             }
-
             else if(operations[i] == "D") {
                 st.push(2 * st.top());
             }
-
             else if(operations[i] == "C") {
                 st.pop();
             }
-
             else {
                 st.push(stoi(operations[i]));
             }
         }
-
         int sum = 0;
-
         while(!st.empty()) {
             sum += st.top();
             st.pop();
         }
-
         return sum;
     }
 };
