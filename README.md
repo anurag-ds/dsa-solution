@@ -116,6 +116,7 @@ Daily DSA Practise in C++
 | [0942-di-string-match](https://github.com/anurag-ds/dsa-solution/tree/master/0942-di-string-match) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/anurag-ds/dsa-solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anurag-ds/dsa-solution/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
+| [3884-first-matching-character-from-both-ends](https://github.com/anurag-ds/dsa-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -222,6 +223,7 @@ Daily DSA Practise in C++
 | [0942-di-string-match](https://github.com/anurag-ds/dsa-solution/tree/master/0942-di-string-match) |
 | [1021-remove-outermost-parentheses](https://github.com/anurag-ds/dsa-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/anurag-ds/dsa-solution/tree/master/1903-largest-odd-number-in-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/anurag-ds/dsa-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
 | ------- |
