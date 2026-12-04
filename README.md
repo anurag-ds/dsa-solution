@@ -18,6 +18,7 @@ Daily DSA Practise in C++
 | [0070-climbing-stairs](https://github.com/anurag-ds/dsa-solution/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/anurag-ds/dsa-solution/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/anurag-ds/dsa-solution/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/anurag-ds/dsa-solution/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/anurag-ds/dsa-solution/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/anurag-ds/dsa-solution/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/anurag-ds/dsa-solution/tree/master/1903-largest-odd-number-in-string) |
@@ -108,6 +109,7 @@ Daily DSA Practise in C++
 | [0148-sort-list](https://github.com/anurag-ds/dsa-solution/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/anurag-ds/dsa-solution/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anurag-ds/dsa-solution/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/anurag-ds/dsa-solution/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/anurag-ds/dsa-solution/tree/master/0234-palindrome-linked-list) |
 | [0455-assign-cookies](https://github.com/anurag-ds/dsa-solution/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/anurag-ds/dsa-solution/tree/master/0680-valid-palindrome-ii) |
@@ -374,6 +376,7 @@ Daily DSA Practise in C++
 | [0142-linked-list-cycle-ii](https://github.com/anurag-ds/dsa-solution/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/anurag-ds/dsa-solution/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/anurag-ds/dsa-solution/tree/master/0160-intersection-of-two-linked-lists) |
+| [0202-happy-number](https://github.com/anurag-ds/dsa-solution/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/anurag-ds/dsa-solution/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/anurag-ds/dsa-solution/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/anurag-ds/dsa-solution/tree/master/0409-longest-palindrome) |
@@ -385,6 +388,7 @@ Daily DSA Practise in C++
 | ------- |
 | [0141-linked-list-cycle](https://github.com/anurag-ds/dsa-solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/anurag-ds/dsa-solution/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/anurag-ds/dsa-solution/tree/master/0202-happy-number) |
 ## Memoization
 |  |
 | ------- |
