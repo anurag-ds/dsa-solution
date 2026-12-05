@@ -226,6 +226,7 @@ Daily DSA Practise in C++
 | [0942-di-string-match](https://github.com/anurag-ds/dsa-solution/tree/master/0942-di-string-match) |
 | [1021-remove-outermost-parentheses](https://github.com/anurag-ds/dsa-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/anurag-ds/dsa-solution/tree/master/1903-largest-odd-number-in-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anurag-ds/dsa-solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anurag-ds/dsa-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
@@ -296,6 +297,7 @@ Daily DSA Practise in C++
 | [1021-remove-outermost-parentheses](https://github.com/anurag-ds/dsa-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/anurag-ds/dsa-solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2104-sum-of-subarray-ranges](https://github.com/anurag-ds/dsa-solution/tree/master/2104-sum-of-subarray-ranges) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anurag-ds/dsa-solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
@@ -475,6 +477,7 @@ Daily DSA Practise in C++
 | [0682-baseball-game](https://github.com/anurag-ds/dsa-solution/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/anurag-ds/dsa-solution/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/anurag-ds/dsa-solution/tree/master/0844-backspace-string-compare) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anurag-ds/dsa-solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
 | ------- |
