@@ -21,6 +21,7 @@ Daily DSA Practise in C++
 | [0202-happy-number](https://github.com/anurag-ds/dsa-solution/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/anurag-ds/dsa-solution/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/anurag-ds/dsa-solution/tree/master/0258-add-digits) |
+| [0263-ugly-number](https://github.com/anurag-ds/dsa-solution/tree/master/0263-ugly-number) |
 | [0509-fibonacci-number](https://github.com/anurag-ds/dsa-solution/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/anurag-ds/dsa-solution/tree/master/1903-largest-odd-number-in-string) |
 ## Array
