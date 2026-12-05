@@ -20,6 +20,7 @@ Daily DSA Practise in C++
 | [0171-excel-sheet-column-number](https://github.com/anurag-ds/dsa-solution/tree/master/0171-excel-sheet-column-number) |
 | [0202-happy-number](https://github.com/anurag-ds/dsa-solution/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/anurag-ds/dsa-solution/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/anurag-ds/dsa-solution/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/anurag-ds/dsa-solution/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/anurag-ds/dsa-solution/tree/master/1903-largest-odd-number-in-string) |
 ## Array
@@ -470,6 +471,7 @@ Daily DSA Practise in C++
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/anurag-ds/dsa-solution/tree/master/0067-add-binary) |
+| [0258-add-digits](https://github.com/anurag-ds/dsa-solution/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/anurag-ds/dsa-solution/tree/master/0682-baseball-game) |
 | [0735-asteroid-collision](https://github.com/anurag-ds/dsa-solution/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/anurag-ds/dsa-solution/tree/master/0844-backspace-string-compare) |
@@ -525,4 +527,8 @@ Daily DSA Practise in C++
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/anurag-ds/dsa-solution/tree/master/0146-lru-cache) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/anurag-ds/dsa-solution/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
