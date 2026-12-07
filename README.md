@@ -22,6 +22,7 @@ Daily DSA Practise in C++
 | [0231-power-of-two](https://github.com/anurag-ds/dsa-solution/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/anurag-ds/dsa-solution/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/anurag-ds/dsa-solution/tree/master/0263-ugly-number) |
+| [0268-missing-number](https://github.com/anurag-ds/dsa-solution/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/anurag-ds/dsa-solution/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/anurag-ds/dsa-solution/tree/master/1903-largest-odd-number-in-string) |
 ## Array
@@ -64,6 +65,7 @@ Daily DSA Practise in C++
 | [0216-combination-sum-iii](https://github.com/anurag-ds/dsa-solution/tree/master/0216-combination-sum-iii) |
 | [0239-sliding-window-maximum](https://github.com/anurag-ds/dsa-solution/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anurag-ds/dsa-solution/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/anurag-ds/dsa-solution/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/anurag-ds/dsa-solution/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/anurag-ds/dsa-solution/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/anurag-ds/dsa-solution/tree/master/0455-assign-cookies) |
@@ -130,6 +132,7 @@ Daily DSA Practise in C++
 | [0088-merge-sorted-array](https://github.com/anurag-ds/dsa-solution/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/anurag-ds/dsa-solution/tree/master/0148-sort-list) |
 | [0242-valid-anagram](https://github.com/anurag-ds/dsa-solution/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/anurag-ds/dsa-solution/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/anurag-ds/dsa-solution/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/anurag-ds/dsa-solution/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/anurag-ds/dsa-solution/tree/master/0561-array-partition) |
@@ -149,6 +152,7 @@ Daily DSA Practise in C++
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/anurag-ds/dsa-solution/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/anurag-ds/dsa-solution/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/anurag-ds/dsa-solution/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/anurag-ds/dsa-solution/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/anurag-ds/dsa-solution/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/anurag-ds/dsa-solution/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/anurag-ds/dsa-solution/tree/master/0540-single-element-in-a-sorted-array) |
@@ -383,6 +387,7 @@ Daily DSA Practise in C++
 | [0202-happy-number](https://github.com/anurag-ds/dsa-solution/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/anurag-ds/dsa-solution/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/anurag-ds/dsa-solution/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/anurag-ds/dsa-solution/tree/master/0268-missing-number) |
 | [0409-longest-palindrome](https://github.com/anurag-ds/dsa-solution/tree/master/0409-longest-palindrome) |
 | [0496-next-greater-element-i](https://github.com/anurag-ds/dsa-solution/tree/master/0496-next-greater-element-i) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/anurag-ds/dsa-solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
@@ -423,6 +428,7 @@ Daily DSA Practise in C++
 | [0137-single-number-ii](https://github.com/anurag-ds/dsa-solution/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/anurag-ds/dsa-solution/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/anurag-ds/dsa-solution/tree/master/0231-power-of-two) |
+| [0268-missing-number](https://github.com/anurag-ds/dsa-solution/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/anurag-ds/dsa-solution/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/anurag-ds/dsa-solution/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Algorithm X
