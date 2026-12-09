@@ -90,6 +90,7 @@ Daily DSA Practise in C++
 | [2089-find-target-indices-after-sorting-array](https://github.com/anurag-ds/dsa-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/anurag-ds/dsa-solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/anurag-ds/dsa-solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2301-match-substring-after-replacement](https://github.com/anurag-ds/dsa-solution/tree/master/2301-match-substring-after-replacement) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anurag-ds/dsa-solution/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [2951-find-the-peaks](https://github.com/anurag-ds/dsa-solution/tree/master/2951-find-the-peaks) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/anurag-ds/dsa-solution/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -231,6 +232,7 @@ Daily DSA Practise in C++
 | [0942-di-string-match](https://github.com/anurag-ds/dsa-solution/tree/master/0942-di-string-match) |
 | [1021-remove-outermost-parentheses](https://github.com/anurag-ds/dsa-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/anurag-ds/dsa-solution/tree/master/1903-largest-odd-number-in-string) |
+| [2301-match-substring-after-replacement](https://github.com/anurag-ds/dsa-solution/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anurag-ds/dsa-solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anurag-ds/dsa-solution/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
@@ -391,6 +393,7 @@ Daily DSA Practise in C++
 | [0409-longest-palindrome](https://github.com/anurag-ds/dsa-solution/tree/master/0409-longest-palindrome) |
 | [0496-next-greater-element-i](https://github.com/anurag-ds/dsa-solution/tree/master/0496-next-greater-element-i) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/anurag-ds/dsa-solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
+| [2301-match-substring-after-replacement](https://github.com/anurag-ds/dsa-solution/tree/master/2301-match-substring-after-replacement) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/anurag-ds/dsa-solution/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -464,6 +467,7 @@ Daily DSA Practise in C++
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/anurag-ds/dsa-solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/anurag-ds/dsa-solution/tree/master/2301-match-substring-after-replacement) |
 ## Z Algorithm
 |  |
 | ------- |
