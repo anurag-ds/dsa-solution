@@ -5,10 +5,10 @@ public:
         int n = s.size();
         int m = sub.size();
 
-        unordered_map<char, unordered_set<char>> mp;
+        bool canReplace[128][128] = {};
 
         for (auto& p : mappings) {
-            mp[p[0]].insert(p[1]);
+            canReplace[p[0]][p[1]] = true;;
         }
 
         for (int i = 0; i <= n - m; i++) {
@@ -18,7 +18,7 @@ public:
                 if (s[i + j] == sub[j]) {
                     continue;
                 }
-                if (mp[sub[j]].count(s[i + j]) == 0) {
+                if (!canReplace[sub[j]][s[i+j]]) {
                     match = false;
                     break;
                 }
