@@ -87,6 +87,7 @@ Daily DSA Practise in C++
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/anurag-ds/dsa-solution/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1539-kth-missing-positive-number](https://github.com/anurag-ds/dsa-solution/tree/master/1539-kth-missing-positive-number) |
 | [1901-find-a-peak-element-ii](https://github.com/anurag-ds/dsa-solution/tree/master/1901-find-a-peak-element-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anurag-ds/dsa-solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anurag-ds/dsa-solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/anurag-ds/dsa-solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/anurag-ds/dsa-solution/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
@@ -121,6 +122,7 @@ Daily DSA Practise in C++
 | [0844-backspace-string-compare](https://github.com/anurag-ds/dsa-solution/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/anurag-ds/dsa-solution/tree/master/0876-middle-of-the-linked-list) |
 | [0942-di-string-match](https://github.com/anurag-ds/dsa-solution/tree/master/0942-di-string-match) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anurag-ds/dsa-solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/anurag-ds/dsa-solution/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/anurag-ds/dsa-solution/tree/master/2406-divide-intervals-into-minimum-number-of-groups) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anurag-ds/dsa-solution/tree/master/3884-first-matching-character-from-both-ends) |
@@ -232,6 +234,7 @@ Daily DSA Practise in C++
 | [0942-di-string-match](https://github.com/anurag-ds/dsa-solution/tree/master/0942-di-string-match) |
 | [1021-remove-outermost-parentheses](https://github.com/anurag-ds/dsa-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/anurag-ds/dsa-solution/tree/master/1903-largest-odd-number-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anurag-ds/dsa-solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2301-match-substring-after-replacement](https://github.com/anurag-ds/dsa-solution/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/anurag-ds/dsa-solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anurag-ds/dsa-solution/tree/master/3884-first-matching-character-from-both-ends) |
